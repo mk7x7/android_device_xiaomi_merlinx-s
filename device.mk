@@ -4,6 +4,13 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
+# Camera information (multiple sensors supported)
+AXION_CAMERA_REAR_INFO := 48,2,2
+AXION_CAMERA_FRONT_INFO := 8
+
+# Processor name (underscores become spaces)
+AXION_PROCESSOR := Helio_G85
+
 # Inherit from mt6768-common
 $(call inherit-product, device/xiaomi/mt6768-common/mt6768.mk)
 
